@@ -7,12 +7,12 @@ be able to scan a barcode.
 
 Next step is to drop a UIView object onto your view, and change the class type to ABBarcodeScanner
 
-![set class]( https://github.com/albebaubles/ABControls/blob/master/abbarcodeSetClass.png )
+![set class]( https://github.com/albebaubles/ABControls/blob/master/docs/img/abbarcodeSetClass.png )
 
 
 Now your view should indicate it's a barcode scanner<br />
 
-![set class](https://github.com/albebaubles/ABControls/blob/master/ABBarcodeScanner.png )
+![set class](https://github.com/albebaubles/ABControls/blob/master/docs/img/ABBarcodeScanner.png )
 
 Now all that is left to do is wire the delegate, set the allowed barcode types 
 (default is all == nil) and you are off and running.  Note the camera turns on
