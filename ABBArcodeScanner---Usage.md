@@ -7,7 +7,7 @@ be able to scan a barcode.
 
 Next step is to drop a UIView object onto your view, and change the class type to ABBarcodeScanner
 
-![set class](../docs/img/abbarcodeSetClass.png )
+![set class](albebaubles/ABControls/docs/img/abbarcodeSetClass.png )
 
 
 Now your view should indicate it's a barcode scanner<br />
@@ -30,4 +30,3 @@ immediately for this control.  No implementation for turning it off/on exists at
 To create a barcode image its as simple as
 
     let barcodeImage = ABBarCode.init("CICode128BarcodeGenerator", "01171811182118061-05").image()
-
