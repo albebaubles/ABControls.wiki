@@ -2,7 +2,7 @@
 You must be sure to add a camera usage description to your project's plist, otherwise you will not
 be able to scan a barcode. 
 
-![camera access setting](../docs/img/cameraAccess.png "plist camera usage statement")
+![camera access setting](../../docs/img/cameraAccess.png "plist camera usage statement")
 
 
 Next step is to drop a UIView object onto your view, and change the class type to ABBarcodeScanner
