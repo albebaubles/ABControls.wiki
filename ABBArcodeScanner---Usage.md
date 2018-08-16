@@ -2,17 +2,17 @@
 You must be sure to add a camera usage description to your project's plist, otherwise you will not
 be able to scan a barcode. 
 
-![camera access setting](../../docs/img/cameraAccess.png "plist camera usage statement")
+![camera access setting](https://github.com/albebaubles/ABControls/blob/master/docs/img/cameraAccess.png "plist camera usage statement")
 
 
 Next step is to drop a UIView object onto your view, and change the class type to ABBarcodeScanner
 
-![set class](albebaubles/ABControls/docs/img/abbarcodeSetClass.png )
+![set class]( https://github.com/albebaubles/ABControls/blob/master/abbarcodeSetClass.png )
 
 
 Now your view should indicate it's a barcode scanner<br />
 
-![set class](../docs/img/ABBarcodeScanner.png )
+![set class](https://github.com/albebaubles/ABControls/blob/master/ABBarcodeScanner.png )
 
 Now all that is left to do is wire the delegate, set the allowed barcode types 
 (default is all == nil) and you are off and running.  Note the camera turns on
